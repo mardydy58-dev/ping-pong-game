@@ -40,7 +40,7 @@ Pong-Game/
 1. Clone the repository:
 
    ```bash
-   [git clone https://github.com/YOUR-USERNAME/Pong-Game.git](https://github.com/mardydy58-dev)
+  (https://github.com/mardydy58-dev)
    ```
 
 2. Navigate to the project directory:
